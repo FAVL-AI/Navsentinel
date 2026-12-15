@@ -1,0 +1,4 @@
+nominal n= 500 fixed_miss=0.102 aci_miss=0.102 aci_full=0.000 aci_empty=0.000
+shift n= 500 fixed_miss=0.484 aci_miss=0.108 aci_full=0.592 aci_empty=0.000
+return n= 500 fixed_miss=0.088 aci_miss=0.090 aci_full=0.002 aci_empty=0.000
+ALL n= 1500 fixed_miss=0.225 aci_miss=0.100 aci_full=0.198 aci_empty=0.000

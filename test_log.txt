@@ -1,0 +1,10 @@
+test_determinism (test_calibration.Tests.test_determinism) ... ok
+test_extremes (test_calibration.Tests.test_extremes) ... ok
+test_miss_bookkeeping (test_calibration.Tests.test_miss_bookkeeping) ... ok
+test_quantile (test_calibration.Tests.test_quantile) ... ok
+test_update (test_calibration.Tests.test_update) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.009s
+
+OK
